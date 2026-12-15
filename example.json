@@ -1,0 +1,4 @@
+[
+  {"id":"start","start_ms":0,"end_ms":1500,"shot":"A paper square on a desk"},
+  {"id":"fold","start_ms":1500,"end_ms":5000,"shot":"Fold the square into a triangle"}
+]

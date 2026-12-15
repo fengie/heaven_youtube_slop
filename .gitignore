@@ -1,0 +1,9 @@
+.env
+.env.*
+private/
+drafts/
+*.mp4
+*.mov
+*.wav
+*.key
+__pycache__/
